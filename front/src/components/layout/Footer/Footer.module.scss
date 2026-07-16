@@ -1,6 +1,6 @@
 @use '../../../assets/variables/variables.colors' as colors;
 
-.sectionBottom {
+.footer {
     display: flex;
     flex-shrink: 0;
     flex-grow: 1;
@@ -14,19 +14,19 @@
     padding-bottom: 50px;
 }
 
-.sectionContainer {
+.footerContainer {
     width: 100%;
     margin: 0 auto;
     z-index: 1;
 }
 
-.container {
+.footerContent {
     position: relative;
     width: 100%;
     z-index: 1;
 }
 
-.containerItem {
+.footerCard {
     display: flex;
     justify-content: flex-start;
     width: 90%;
@@ -39,12 +39,12 @@
     background-repeat: no-repeat;
 }
 
-.orangeBlockWrapper {
+.decoration {
     position: relative;
     z-index: -1;
 }
 
-.orangeBlock {
+.decorationBlock {
     width: 200px;
     height: 200px;
     position: absolute;
@@ -54,7 +54,7 @@
     margin-left: -30px;
 }
 
-.containerImg {
+.footerLayout {
     position: relative;
     top: 0;
     left: 3%;
@@ -65,34 +65,34 @@
     justify-content: flex-start;
 }
 
-.containerImgBottom {
+.footerInfo {
     width: 80%;
     margin-left: 7%;
 }
 
-.flexLeft {
+.footerText {
     width: 100%;
 }
 
-.primaryText {
+.title {
     font-size: 30px;
     font-weight: 700;
     font-family: 'PT Serif', serif;
     color: colors.$color-text-white;
 }
 
-.secondaryText {
+.subtitle {
     font-size: 15px;
     font-weight: 500;
     color: colors.$color-text-secondary;
     text-align: start;
 }
 
-.bottomImages {
+.imageList {
     width: 100%;
 }
 
-.imgBottom {
+.imageCard {
     position: relative;
     width: 25%;
     margin: 5px;
@@ -102,7 +102,7 @@
 }
 
 @media (max-width: 1000px) {
-    .containerItem {
+    .footerCard {
         width: 90%;
         margin: 0 5%;
         margin-bottom: 20px;
@@ -110,7 +110,7 @@
         background-position: 10px 10px;
     }
 
-    .containerImg {
+    .footerLayout {
         top: 70px;
         left: 50px;
         width: 86%;
@@ -119,12 +119,12 @@
         justify-content: flex-start;
     }
 
-    .containerImgBottom {
+    .footerInfo {
         width: 100%;
         margin-left: 0;
     }
 
-    .imgBottom {
+    .imageCard {
         width: 100%;
         padding: 20px;
         margin-top: 30px;
