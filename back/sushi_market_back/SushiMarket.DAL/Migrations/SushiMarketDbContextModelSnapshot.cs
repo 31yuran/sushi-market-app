@@ -179,7 +179,11 @@ namespace SushiMarket.DAL.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<string>("DescriptionKey")
+                    b.Property<string>("DescriptionKeyEn")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("DescriptionKeyUa")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
@@ -187,7 +191,11 @@ namespace SushiMarket.DAL.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<string>("TitleKey")
+                    b.Property<string>("TitleKeyEn")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("TitleKeyUa")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
@@ -251,11 +259,19 @@ namespace SushiMarket.DAL.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("INTEGER");
 
-                    b.Property<string>("DateKey")
+                    b.Property<string>("DateKeyEn")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<string>("DescriptionKey")
+                    b.Property<string>("DateKeyUa")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("DescriptionKeyEn")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("DescriptionKeyUa")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
@@ -267,7 +283,11 @@ namespace SushiMarket.DAL.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<string>("TitleKey")
+                    b.Property<string>("TitleKeyEn")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("TitleKeyUa")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
