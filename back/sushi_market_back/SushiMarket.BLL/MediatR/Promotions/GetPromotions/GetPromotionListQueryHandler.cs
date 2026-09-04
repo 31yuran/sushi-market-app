@@ -2,17 +2,17 @@
 using AutoMapper.QueryableExtensions;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
-using SushiMarket.BLL.DTOs;
+using SushiMarket.BLL.DTOs.Promotions;
 using SushiMarket.DAL;
 
 namespace SushiMarket.BLL.MediatR.Promotions.GetPromotions
 {
-    public class GetPromotionListQueryHandler : IRequestHandler<GetPromotionListQuery, IEnumerable<PromotionDto>>
+    public class GetLocationListQueryHandler : IRequestHandler<GetPromotionListQuery, IEnumerable<PromotionDto>>
     {
         private readonly SushiMarketDbContext _context;
         private readonly IMapper _mapper;
 
-        public GetPromotionListQueryHandler(SushiMarketDbContext context, IMapper mapper)
+        public GetLocationListQueryHandler(SushiMarketDbContext context, IMapper mapper)
         {
             _context = context;
             _mapper = mapper;
